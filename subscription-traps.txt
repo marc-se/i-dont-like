@@ -1,6 +1,5 @@
-# Title: Margot Brands Limited Subscription Traps
-# Description: Blocks known subscription trap domains operated by Margot Brands Ltd.
-# Updated: 2026-12-05
+# Title: Subscription Traps
+# Description: Blocks known subscription trap domains
 
 ||bongochat.com^
 ||novasparkling.com^
