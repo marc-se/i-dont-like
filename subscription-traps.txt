@@ -2,13 +2,8 @@
 # Description: Blocks known subscription trap domains operated by Margot Brands Ltd.
 # Updated: 2026-12-05
 
-0.0.0.0 bongochat.com
-0.0.0.0 www.bongochat.com
-0.0.0.0 novasparkling.com
-0.0.0.0 www.novasparkling.com
-0.0.0.0 astrolonova.com
-0.0.0.0 www.astrolonova.com
-0.0.0.0 fitnovaness.com
-0.0.0.0 www.fitnovaness.com
-0.0.0.0 novavitalia.com
-0.0.0.0 www.novavitalia.com
+||bongochat.com^
+||novasparkling.com^
+||astrolonova.com^
+||fitnovaness.com^
+||novavitalia.com^
