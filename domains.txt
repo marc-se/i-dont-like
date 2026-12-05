@@ -1,5 +1,15 @@
-### f*!%d up customer support
-coffeecircle.com
-bose.com
-heldenschmiede.eu
-am-angelsport-onlineshop.de
+# Title: f*!%d up customer support
+# Description: block list for personal use only; includes companies with which I no longer want any digital interactions
+# Updated: 2026-12-05
+
+# Coffee Circle
+||coffeecircle.com^
+||coffeecircle.de^
+
+# Bose
+||bose.com^
+||bose.de^
+||bosecreative.com^
+
+# Heldenschmiede
+||heldenschmiede.eu^
